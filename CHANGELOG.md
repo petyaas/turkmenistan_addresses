@@ -1,3 +1,9 @@
+## 1.1.1
+
+* Fresh OSM data (2026-12-24): 1,973 settlements, 3,190 streets,
+  7,180 houses, 3,339 public places. The asset is 396 KB.
+* No API or database format changes.
+
 ## 1.1.0
 
 * Public places: 3,282 airports, stations, hospitals, ministries, markets

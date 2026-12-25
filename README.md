@@ -4,13 +4,13 @@
 
 [![pub package](https://img.shields.io/pub/v/turkmenistan_addresses.svg)](https://pub.dev/packages/turkmenistan_addresses)
 
-Offline address search for Turkmenistan: 1,941 settlements (52 of them
-cities), 3,166 streets, 7,091 houses and 3,282 public places — airports,
+Offline address search for Turkmenistan: 1,973 settlements (51 of them
+cities), 3,190 streets, 7,180 houses and 3,339 public places — airports,
 stations, hospitals, ministries, markets. The database is built from
 OpenStreetMap and ships inside the package — no network is used at load
 time or at query time.
 
-The asset is **391 KB**.
+The asset is **396 KB**.
 
 On pub.dev: <https://pub.dev/packages/turkmenistan_addresses>
 
@@ -18,7 +18,7 @@ On pub.dev: <https://pub.dev/packages/turkmenistan_addresses>
 
 ```yaml
 dependencies:
-  turkmenistan_addresses: ^1.1.0
+  turkmenistan_addresses: ^1.1.1
 ```
 
 ## Usage
@@ -129,23 +129,23 @@ Measured under `flutter test` (JIT; release is faster):
 The data is OSM, with everything that implies.
 
 **For 23% of houses the street was inferred, not recorded.**
-`addr:street` is present on 5,452 houses out of 7,091; the rest got their
+`addr:street` is present on 5,511 houses out of 7,180; the rest got their
 street from the nearest road within 150 m. The flag is
 `Address.streetIsExact` — showing the address is fine either way, but
 claiming that OSM says so is only fine in the first case.
 
-**Houses whose street could not be determined were dropped** — 390 of
+**Houses whose street could not be determined were dropped** — 392 of
 them. A bare number is unsearchable: "house 12" exists in every block.
 
-**The country has far more houses than this.** The extract holds 160,149
-buildings and 95% of them carry no `addr:housenumber` at all. No amount
+**The country has far more houses than this.** The extract holds 166,349
+buildings and 96% of them carry no `addr:housenumber` at all. No amount
 of processing will show a number that is not in OSM.
 
 **Only what lies inside the border is kept.** The extract reaches across
 it, and its bounding box holds Mashhad and half of Khorezm; the builder
 checks the country's border polygon itself.
 
-**A public place without a name is dropped** — 1,875 of them: an unnamed
+**A public place without a name is dropped** — 1,880 of them: an unnamed
 pharmacy cannot be searched for. One mapped twice (an airport's outline
 and its terminal node, a station node and its building) is kept once.
 
@@ -161,7 +161,7 @@ The finished database is in `assets/`; you only need to rebuild it to
 pick up fresher OSM data. You will need a Turkmenistan extract in `.pbf`
 format (from [download.geofabrik.de](https://download.geofabrik.de/asia/turkmenistan.html),
 for instance). It is not kept in the repository: 25 MB of input against
-391 KB of output.
+396 KB of output.
 
 ```bash
 python3 -m venv tool/.venv && tool/.venv/bin/pip install osmium   # once

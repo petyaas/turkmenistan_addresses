@@ -325,7 +325,7 @@ class StreetScreen extends StatelessWidget {
           ? const _Centered(
               icon: Icons.home_outlined,
               title: 'No numbered houses',
-              subtitle: '95% of buildings in OSM carry no addr:housenumber',
+              subtitle: '96% of buildings in OSM carry no addr:housenumber',
             )
           : ListView.separated(
               itemCount: houses.length,
@@ -379,7 +379,7 @@ class _Welcome extends StatelessWidget {
         const SizedBox(height: 8),
         Text(
           '${db.placeCount} settlements, ${db.streetCount} streets, '
-          '${db.addressCount} houses — a 292 KB asset.',
+          '${db.addressCount} houses — a 396 KB asset.',
           style: style.bodyMedium,
         ),
         const SizedBox(height: 24),

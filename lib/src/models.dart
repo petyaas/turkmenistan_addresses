@@ -82,7 +82,7 @@ class Address {
   /// Whether the street came from the house's own `addr:street` tag (true)
   /// or was inferred from the nearest road (false).
   ///
-  /// The tag is present on 76% of houses. The rest had their street
+  /// The tag is present on 77% of houses. The rest had their street
   /// determined geometrically and it may be the wrong one — fine to show
   /// either way, not fine to claim OSM says so.
   final bool streetIsExact;
